@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{E1A83AF9-82E3-47E7-9322-2894987243B2}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>WindowsFormsApp29</RootNamespace>
+    <AssemblyName>WindowsFormsApp29</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System">
+      <HintPath>..\..\..\..\..\..\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Anasafyafrm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Anasafyafrm.Designer.cs">
+      <DependentUpon>Anasafyafrm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EmanetKitapListelefrm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EmanetKitapListelefrm.Designer.cs">
+      <DependentUpon>EmanetKitapListelefrm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EmanetKitapVerfrm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EmanetKitapVerfrm.Designer.cs">
+      <DependentUpon>EmanetKitapVerfrm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EmanetKitapİadefrm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EmanetKitapİadefrm.Designer.cs">
+      <DependentUpon>EmanetKitapİadefrm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Grafikfrm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Grafikfrm.Designer.cs">
+      <DependentUpon>Grafikfrm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="KitapEklefrm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="KitapEklefrm.Designer.cs">
+      <DependentUpon>KitapEklefrm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="kitapListelefrm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="kitapListelefrm.Designer.cs">
+      <DependentUpon>kitapListelefrm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Sıralamafrm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sıralamafrm.Designer.cs">
+      <DependentUpon>Sıralamafrm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UyeEklefrm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UyeEklefrm.Designer.cs">
+      <DependentUpon>UyeEklefrm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UyeListelemefrm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UyeListelemefrm.Designer.cs">
+      <DependentUpon>UyeListelemefrm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Anasafyafrm.resx">
+      <DependentUpon>Anasafyafrm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EmanetKitapListelefrm.resx">
+      <DependentUpon>EmanetKitapListelefrm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EmanetKitapVerfrm.resx">
+      <DependentUpon>EmanetKitapVerfrm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EmanetKitapİadefrm.resx">
+      <DependentUpon>EmanetKitapİadefrm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Grafikfrm.resx">
+      <DependentUpon>Grafikfrm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="KitapEklefrm.resx">
+      <DependentUpon>KitapEklefrm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="kitapListelefrm.resx">
+      <DependentUpon>kitapListelefrm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Sıralamafrm.resx">
+      <DependentUpon>Sıralamafrm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UyeEklefrm.resx">
+      <DependentUpon>UyeEklefrm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UyeListelemefrm.resx">
+      <DependentUpon>UyeListelemefrm.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dd3d1972-8ff6-46d7-a5db-c4269c559845.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dd3d1972-8ff6-46d7-a5db-c4269c5598451.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
