@@ -47,6 +47,6 @@ Kullanıcıların tüm işlemlere kolayca erişebildiği ana menü ekranı.
 Zahidegül Yıldırım 
 
 
-Zahidegül Yıldırım
+
 
 Bilgisayar Programcılığı Öğrencisi
